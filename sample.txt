@@ -1,0 +1,3 @@
+The quick brown fox jumps over the lazy dog.
+The dog barks, and the fox runs away.
+Practice makes perfect, but practice takes time.
